@@ -13,7 +13,7 @@ If you want to build the project, the first step is to get the code on your comp
 
 ## 2. Installing Node.js & npm
 
-The entire build process is based around [node](https://nodejs.org/) and [npm](https://www.npmjs.com/). If you know how to use these tools just make sure that you have the correct version installed and skip to the [next step](https://github.com/Rydion/Snapp/wiki/Building-Snapp#4-angular--typescript).  
+The entire build process is based around [node](https://nodejs.org/) and [npm](https://www.npmjs.com/). If you know how to use these tools just make sure that you have the correct version installed, install the dependencies and skip to the [next step](https://github.com/Rydion/Snapp/wiki/Building-Snapp#4-angular--typescript).  
   
 Npm gets installed automatically during the installation of Node.js, the installation process will vary slightly depending on your OS, but a good place to start looking would be [Node.js' download page](https://nodejs.org/en/download/current/). Make sure that you install the **Current - Latest Features** version.  
   
