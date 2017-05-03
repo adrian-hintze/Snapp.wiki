@@ -1,6 +1,40 @@
-If you want to build the project the first step is to get the code on your computer. Preferably use git to clone the repository. Alternatively just download the entire project as a zip file.  
+This page will go over some concepts of how the project is structured and what is needed in order to build it. This guide will only cover the basics and explain how to build it out-of-the-box.  
   
-The entire project build is based around [node](https://nodejs.org/en/) and [npm](https://www.npmjs.com/). If you know how to use these tools just read the short guide. If not there's also a longer, more detailed guide available, but it is strongly advised that you check out the [npm docs](https://docs.npmjs.com/) before starting.
+TL;DR
+* Install **node** & **npm**
+* Clone the repository
+* Install all project dependencies: **npm install**
+* Build everything: **npm run build**
+* All the compiled code and resources are found in **build/**
+
+## Obtaining the code
+
+If you want to build the project, the first step is to get the code on your computer. Preferably use git to clone the repository. Alternatively just download the entire project as a zip file.  
+
+## Node.js & npm
+
+The entire build process is based around [node](https://nodejs.org/) and [npm](https://www.npmjs.com/). If you know how to use these tools just make sure that you have the correct version installed and skip to the [next step](https://github.com/Rydion/Snapp/wiki/Building-Snapp#angular--typescript).  
+  
+Npm gets installed automatically during the installation of Node.js, the installation process will vary slightly depending on your OS, but a good place to start looking would be [Node.js' download page](https://nodejs.org/en/download/). Make sure that you install the **Current - Latest Features** version.  
+  
+If you never used npm it's strongly advised that you check out the [npm docs](https://docs.npmjs.com/) before starting.
+
+## Angular & TypeScript
+
+All of the code is written in [Typescript](https://www.typescriptlang.org/), therefore it needs to be transpiled to JavaScript. This is done by the TypeScript compiler. The compiler needs to be configured correctly, this is usually done by including a **tsconfig.json** file in the project. As this project contains both client and server code and they have different needs you will find two different files in the project root, **client-tsconfig.json** and **server-tsconfig.json**.
+  
+The server code does not need any more than the TypeScript compiler. The client code though needs a little extra help. We use [webpack](https://webpack.github.io/) to take care of all the complex building process. Webpack also needs configurations files to work properly, they are found in the **conf/** folder.
+
+
+
+
+
+
+
+
+The entire build is based around [node](https://nodejs.org/en/) and [npm](https://www.npmjs.com/). If you know how to use these tools just read the short guide. If not there's also a longer, more detailed guide available, but it is strongly advised that you check out the [npm docs](https://docs.npmjs.com/) before starting.  
+  
+
 
 
  ## I know what I am doing. Cut to the chase.
