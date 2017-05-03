@@ -7,6 +7,13 @@ TL;DR
 * Build everything: **npm run build**
 * All the compiled code and resources are found in **build/**
 
+1. [Obtaining the code](https://github.com/Rydion/Snapp/wiki/Building-Snapp#1-obtaining-the-code)
+2. [Installing Node.js & npm](https://github.com/Rydion/Snapp/wiki/Building-Snapp#2-installing-nodejs--npm)
+3. [Downloading dependencies](https://github.com/Rydion/Snapp/wiki/Building-Snapp#3-downloading-dependencies)
+4. [Angular & Typescript](https://github.com/Rydion/Snapp/wiki/Building-Snapp#4-angular--typescript)
+5. [Build](https://github.com/Rydion/Snapp/wiki/Building-Snapp#5-build)
+5. [Deploy](https://github.com/Rydion/Snapp/wiki/Building-Snapp#6-deploy)
+
 ## 1. Obtaining the code
 
 If you want to build the project, the first step is to get the code on your computer. Preferably use git to clone the repository. Alternatively just download the entire project as a zip file.  
