@@ -30,7 +30,7 @@ If you never used npm it's strongly advised that you check out the [npm docs](ht
 
 The build process has several dependencies. These are all defined in the **package.json** file found in the project root directory. Npm will manage them all for us.  
   
-In our preferred shell we just need to navigate to the project root directory. Once there we execute the following command: **npm install**. This may take a while as it will download all project dependencies.  
+In our preferred shell we just need to navigate to the project root directory. Once there we execute the following command: **npm install**. This may take a while as it will download all of the project dependencies.  
   
 Once the process finishes we will see a new folder in the project root directory, **node_modules/**. Inside this folder there will be a bunch of other folders, these are all of the dependencies.
 
