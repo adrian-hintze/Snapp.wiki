@@ -28,7 +28,7 @@ If you never used npm it's strongly advised that you check out the [npm docs](ht
 
 ## 3. Downloading dependencies
 
-The build process has several dependencies. These are all defined in the **package.json** file found in the project root directory. We don't need to care much about these dependencies as npm will manage them all for us.  
+The build process has several dependencies. These are all defined in the **package.json** file found in the project root directory. Npm will manage them all for us.  
   
 In our preferred shell we just need to navigate to the project root directory. Once there we execute the following command: 
 **npm install**. This may take a while as it will download all project dependencies.  
