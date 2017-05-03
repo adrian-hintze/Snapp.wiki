@@ -1,5 +1,5 @@
 * [Home](https://github.com/Rydion/Snapp/wiki)
-* [How to use Snapp](https://github.com/Rydion/Snapp/wiki/How to use Snapp)
+* [How to use Snapp](https://github.com/Rydion/Snapp/wiki/How-to-use-Snapp)
 * [Issues](https://github.com/Rydion/Snapp/wiki/Issues)
 * [Building Snapp](https://github.com/Rydion/Snapp/wiki/Building-Snapp)
 * [Deploying Snapp](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp)
