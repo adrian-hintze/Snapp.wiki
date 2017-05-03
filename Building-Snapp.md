@@ -30,28 +30,18 @@ Once the process finishes we will see a new folder in the project root directory
 
 ## 4. Angular & TypeScript
 
+This section is only necessary if you want to learn a little bit more about the build process, if you just want to build the project skip to the [next step](https://github.com/Rydion/Snapp/wiki/Building-Snapp#5-build).  
+  
 All of the code is written in [Typescript](https://www.typescriptlang.org/), therefore it needs to be transpiled to JavaScript. This is done by the TypeScript compiler, which we have downloaded in the last step by using npm. The compiler needs to be configured correctly, this is usually done by including a **tsconfig.json** file in the project. As this project contains both client and server code, and they have different needs, there are two files in the project root directory, **client-tsconfig.json** and **server-tsconfig.json**.
   
 The server code does not need any more than the TypeScript compiler. The client code though needs a little extra help. We use [webpack](https://webpack.github.io/) to take care of all the complex building process. Webpack has also been downloaded by npm and also needs configurations files to work properly, they are found in the **conf/** folder.
 
+## 5. Build
 
-
-
-
-
-
-
-
-
-
- ## I know what I am doing. Cut to the chase.
-
-The package.json defines the entire build project using several scripts, the packages are also neatly divided into development and production.  
+At this point we have everything in place to build the project. The **package.json** file has several **scripts** defined that automate the process. Most scripts are only useful if we are modifying the code and only want to build a subset of it. If we want to build everything we only need one command: **npm run build**.  
   
-Once you have installed the necessary packages, if you just want to build the entire thing (copy necessary files, compile client code and transpile server code) just execute the build script (npm run build). If you are tinkering around with the code check the package.json and you will find several other scripts that only execute part of the build process.  
+Once all tasks have finished executing we will have the entire project correctly build and structured in the **build/** directory.  
   
-The s
+## 6. Deploy
 
-Everything will end up in the build folder.
-
- you shouldn't need any extra help, just know that the npm script you gotta run is build (npm run build). The complete build will be in the **build** folder.
+Once we have correctly build the application we can deploy it on some machine, to see how please go over to [this page](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp).
