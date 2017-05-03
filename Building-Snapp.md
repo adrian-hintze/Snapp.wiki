@@ -11,8 +11,8 @@ This page will go over some concepts of how the project is structured and what i
 2. [Installing Node.js & npm](https://github.com/Rydion/Snapp/wiki/Building-Snapp#2-installing-nodejs--npm)
 3. [Downloading dependencies](https://github.com/Rydion/Snapp/wiki/Building-Snapp#3-downloading-dependencies)
 4. [Angular & Typescript](https://github.com/Rydion/Snapp/wiki/Building-Snapp#4-angular--typescript)
-5. [Build](https://github.com/Rydion/Snapp/wiki/Building-Snapp#5-build)
-5. [Deploy](https://github.com/Rydion/Snapp/wiki/Building-Snapp#6-deploy)
+5. [Building](https://github.com/Rydion/Snapp/wiki/Building-Snapp#5-building)
+5. [Deploying](https://github.com/Rydion/Snapp/wiki/Building-Snapp#6-deploying)
 
 ## 1. Obtaining the code
 
@@ -42,12 +42,12 @@ All of the code is written in [Typescript](https://www.typescriptlang.org/), the
   
 The server code does not need any more than the TypeScript compiler. The client code though needs a little extra help. We use [webpack](https://webpack.github.io/) to take care of all the complex building process. Webpack has also been downloaded by npm and also needs configurations files to work properly, they are found in the **conf/** folder.
 
-## 5. Build
+## 5. Building
 
 At this point we have everything in place to build the project. The **package.json** file has several **scripts** defined that automate the process. Most scripts are only useful if we are modifying the code and only want to build a subset of it. If we want to build everything we only need one command: **npm run build**.  
   
 Once all tasks have finished executing we will have the entire project correctly build and structured in the **build/** directory.  
   
-## 6. Deploy
+## 6. Deploying
 
 Once we have correctly build the application we can deploy it on some machine, to see how please go over to [this page](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp).
