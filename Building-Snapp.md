@@ -36,7 +36,7 @@ Once the process finishes we will see a new folder in the project root directory
 
 ## 4. Angular & TypeScript
 
-This section is only necessary if you want to learn a little bit more about the build process, if you just want to build the project skip to the [next step](https://github.com/Rydion/Snapp/wiki/Building-Snapp#5-build).  
+This section is only necessary if you want to learn a little bit more about the build process, if you just want to build the project skip to the [next step](https://github.com/Rydion/Snapp/wiki/Building-Snapp#5-building).  
   
 All of the code is written in [Typescript](https://www.typescriptlang.org/), therefore it needs to be transpiled to JavaScript. This is done by the TypeScript compiler, which we have downloaded in the last step by using npm. The compiler needs to be configured correctly, this is usually done by including a **tsconfig.json** file in the project. As this project contains both client and server code, and they have different needs, there are two files in the project root directory, **client-tsconfig.json** and **server-tsconfig.json**.
   
@@ -46,8 +46,8 @@ The server code does not need any more than the TypeScript compiler. The client 
 
 At this point we have everything in place to build the project. The **package.json** file has several **scripts** defined that automate the process. Most scripts are only useful if we are modifying the code and only want to build a subset of it. If we want to build everything we only need one command: **npm run build**.  
   
-Once all tasks have finished executing we will have the entire project correctly build and structured in the **build/** directory.  
+Once all tasks have finished executing we will have the entire project correctly built and structured in the **build/** directory.  
   
 ## 6. Deploying
 
-Once we have correctly build the application we can deploy it on some machine, to see how please go over to [this page](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp).
+Once we have correctly built the application we can deploy it on some machine, to see how please go over to [this page](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp).
