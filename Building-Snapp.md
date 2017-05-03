@@ -1,11 +1,11 @@
 This page will go over some concepts of how the project is structured and what is needed in order to build it. This guide will only cover the basics and explain how to build it out-of-the-box.  
   
-TL;DR
-* Install **node** & **npm**
-* Clone the repository
-* Install all project dependencies: **npm install**
-* Build everything: **npm run build**
-* All the compiled code and resources are found in **build/**
+> TL;DR
+> * Install **node** & **npm**
+> * Clone the repository
+> * Install all project dependencies: **npm install**
+> * Build everything: **npm run build**
+> * All the compiled code and resources are found in **build/**
 
 1. [Obtaining the code](https://github.com/Rydion/Snapp/wiki/Building-Snapp#1-obtaining-the-code)
 2. [Installing Node.js & npm](https://github.com/Rydion/Snapp/wiki/Building-Snapp#2-installing-nodejs--npm)
