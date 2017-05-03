@@ -1,6 +1,6 @@
 Issues are a way to comunicating to Snapp's author bugs found in the software and improvements that one would like to see in it.  
   
-To see which issues are open, or create a new one, use [GitHub's issue tracker](https://github.com/Rydion/Snapp/issues).  
+To find out which issues are open, or create a new one, use [GitHub's issue tracker](https://github.com/Rydion/Snapp/issues).  
 Please try to avoid opening duplicated issues (use the search bar).  
 
 If for some reason you don't own a GitHub account and cannot/want not to open one, you can contact the author using the email address found in the wiki's footer. But please, try to use GitHub if possible.
