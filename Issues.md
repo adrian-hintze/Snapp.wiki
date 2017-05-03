@@ -1,4 +1,4 @@
-Issues are a way to comunicating to Snapp's author bugs found in the software and improvements that one would like to see in the software.  
+Issues are a way to comunicating to Snapp's author bugs found in the software and improvements that one would like to see in it.  
   
 To see which issues are open, or create a new one, please use [GitHub's issue tracker](https://github.com/Rydion/Snapp/issues).  
 Please try to avoid opening duplicated issues (use the search bar).  
