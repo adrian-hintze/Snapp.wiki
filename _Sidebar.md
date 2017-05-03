@@ -1,4 +1,6 @@
 * [Home](https://github.com/Rydion/Snapp/wiki)
-* [Issues](https://github.com/Rydion/Snapp/wiki/issues)
+* [Issues](https://github.com/Rydion/Snapp/wiki/Issues)
+* [Building Snapp](https://github.com/Rydion/Snapp/wiki/Building-Snapp)
+* [Deploying Snapp](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp)
 * [FAQ: General](https://github.com/Rydion/Snapp/wiki/FAQ:-General)
 * [FAQ: Technical](https://github.com/Rydion/Snapp/wiki/FAQ:-Technical)
