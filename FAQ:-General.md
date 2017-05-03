@@ -1,0 +1,1 @@
+This page includes general frequently asked questions about Snapp.
