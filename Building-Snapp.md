@@ -16,7 +16,7 @@ This page will go over some concepts of how the project is structured and what i
 
 ## 1. Obtaining the code
 
-If you want to build the project, the first step is to get the code on your computer. Preferably use git to clone the repository. Alternatively just download the entire project as a zip file.  
+If you want to build the project, the first step is to get the code on your computer. Preferably use **git** to clone the repository. Alternatively just download the entire project as a zip file.  
 
 ## 2. Installing Node.js & npm
 
@@ -30,21 +30,25 @@ If you never used npm it's strongly advised that you check out the [npm docs](ht
 
 The build process has several dependencies. These are all defined in the **package.json** file found in the project root directory. Npm will manage them all for us.  
   
-In our preferred shell we just need to navigate to the project root directory. Once there we execute the following command: **npm install**. This may take a while as it will download all of the project dependencies.  
+Open your preferred shell and navigate to the project root directory. Once there, execute the following command:
+> npm install  
+
+This may take a while as it will download all of the project dependencies.  
   
-Once the process finishes we will see a new folder in the project root directory, **node_modules/**. Inside this folder there will be a bunch of other folders, these are all of the dependencies.
+Once the process finishes we will see a new folder in the project root directory, **node_modules/**. Inside this folder there will be a bunch of other folders, these are all the dependencies.
 
 ## 4. Angular & TypeScript
 
 This section is only necessary if you want to learn a little bit more about the build process, if you just want to build the project skip to the [next step](https://github.com/Rydion/Snapp/wiki/Building-Snapp#5-building).  
   
-All of the code is written in [Typescript](https://www.typescriptlang.org/), therefore it needs to be transpiled to JavaScript. This is done by the TypeScript compiler, which we have downloaded in the last step by using npm. The compiler needs to be configured correctly, this is usually done by including a **tsconfig.json** file in the project. As this project contains both client and server code, and they have different needs, there are two files in the project root directory, **client-tsconfig.json** and **server-tsconfig.json**.
+All of the code is written in [Typescript](https://www.typescriptlang.org/), therefore it needs to be transpiled to JavaScript. This is done by the TypeScript compiler (**tsc**), which we have downloaded in the last step by using npm. The compiler needs to be configured correctly, this is usually done by including a **tsconfig.json** file in the project. As this project contains both client and server code, and they have different needs, there are two files in the project root directory, **client-tsconfig.json** and **server-tsconfig.json**.
   
 The server code does not need any more than the TypeScript compiler. The client code though needs a little extra help. We use [webpack](https://webpack.github.io/) to take care of all the complex building process. Webpack has also been downloaded by npm and also needs a configuration file to work properly, **webpack.config.js**. As webpack's configuration is somewhat more complex, its configuration is defined across several files in the **conf/** folder and the main file only imports it.
 
 ## 5. Building
 
-At this point we have everything in place to build the project. The **package.json** file has several **scripts** defined that automate the process. Most scripts are only useful if we are modifying the code and only want to build a subset of it. If we want to build everything we only need one command: **npm run build**.  
+At this point we have everything in place to build the project. The **package.json** file has several **scripts** defined that automate the process. Most scripts are only useful if we are modifying the code and only want to build a subset of it. If we want to build everything we only need one command:
+> npm run build  
   
 Once all tasks have finished executing we will have the entire project correctly built and structured in the new **build/** directory.  
   
