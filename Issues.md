@@ -7,7 +7,7 @@ If for some reason you don't own a GitHub account and cannot, or want not to, op
 
 ## Opening a new issue
 
-If you are going to open a new bug issue please do the following:
+If you are going to open a new **bug** issue please do the following:
 * Describe exactly what the problem is and what actions lead to it
 * Make clear which Snapp version you are using
 * Make clear which operating system you are using, and its version
