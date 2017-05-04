@@ -46,7 +46,7 @@ The server code does not need any more than the TypeScript compiler. The client 
 
 At this point we have everything in place to build the project. The **package.json** file has several **scripts** defined that automate the process. Most scripts are only useful if we are modifying the code and only want to build a subset of it. If we want to build everything we only need one command: **npm run build**.  
   
-Once all tasks have finished executing we will have the entire project correctly built and structured in the **build/** directory.  
+Once all tasks have finished executing we will have the entire project correctly built and structured in the new **build/** directory.  
   
 ## 6. Deploying
 
