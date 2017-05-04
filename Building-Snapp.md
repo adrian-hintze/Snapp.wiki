@@ -35,7 +35,7 @@ Open your preferred shell and navigate to the project root directory. Once there
 
 This may take a while as it will download all of the project dependencies.  
   
-Once the process finishes we will see a new folder in the project root directory, **node_modules/**. Inside this folder there will be a bunch of other folders, these are all the dependencies.
+Once the process finishes we will see a new folder in the project root directory, **node_modules**. Inside this directory you'll see be a bunch of other directories, these are all the dependencies.
 
 ## 4. Angular & TypeScript
 
