@@ -11,7 +11,7 @@ Snapp is a tool that generates standalone executables from [Snap](https://snap.b
 
 ## Why Snapp?
 
-Once a user has finished a Snap project it can be saved to the cloud or exported to an XML file. Although this saves the user's progress and allows sharing the project, it's just not quite the same as having a true executable to show for all the hard work! Isn't it much cooler to show your friends a standalone program than some code executing on someone else's webpage?  
+Once a user has finished a Snap project it can be saved to the cloud or exported to an XML file. Although this saves the user's progress and allows sharing the project, it's just not quite the same as having a true executable to show for all the hard work! Isn't it much cooler to show your friends a standalone program than some code executing on someone else's webpage? (hint: it is)  
   
 Snapp separates the project from the framework, allowing the user to execute their project without depending on a browser or an internet connection, and being able to share the project easily with Snap nonusers.
 
