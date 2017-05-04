@@ -13,7 +13,7 @@ This is a [known issue](https://github.com/Rydion/Snapp/issues/3). Basically I d
 
 ## My program  stops executing at the same point every time!
 
-Check this other [Q&A](https://github.com/Rydion/Snapp/wiki/FAQ:-General#my-sounds-arent-playing-they-work-well-with-snap). If Snap cannot play a sound under certain conditions it never resumes the execution of the code. This isn't a problem in the browser, but it is with Snapp.
+Check this other [Q&A](https://github.com/Rydion/Snapp/wiki/FAQ:-General#my-sounds-arent-playing-they-work-well-with-snap). If Snap cannot play a sound, under certain conditions, it never resumes the execution of the code. This isn't a problem in the browser, but it is with Snapp.
 
 ## I submit my project, wait but my browser never downloads anything!
 
