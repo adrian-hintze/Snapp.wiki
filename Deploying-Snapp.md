@@ -33,7 +33,7 @@ Put the **build** directory and the package.json into whatever directory you wan
 
 If you are deploying on the same machine where you built Snapp yo can skip to the [next step]().
 
-If not you need to install them on the new machine also. A bit more information about the process is found [here](https://github.com/Rydion/Snapp/wiki/Building-Snapp#2-installing-nodejs--npm).
+If not, you will need to install them on the new machine also. A bit more information about the process is found [here](https://github.com/Rydion/Snapp/wiki/Building-Snapp#2-installing-nodejs--npm).
 
 ## 4. Installing production dependencies
 
