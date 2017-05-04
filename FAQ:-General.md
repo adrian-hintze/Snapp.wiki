@@ -1,6 +1,6 @@
 This page includes general frequently asked questions about Snapp.
 
-* [My sounds aren't playing! They work well with Snap!](https://github.com/Rydion/Snapp/wiki/FAQ%3A-General/#my-sounds-arent-playing-they-work-well-with-snap)
+* [My sounds aren't playing! They work well with Snap!](https://github.com/Rydion/Snapp/wiki/FAQ:-General#my-sounds-arent-playing-they-work-well-with-snap)
 * [My program  stops executing at the same point every time!]()
 * [I submit my project, wait but my browser never downloads anything!]()
 * [The Snapp version you provide takes forever...]()
