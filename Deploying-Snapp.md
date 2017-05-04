@@ -2,35 +2,51 @@
 
 One you have [built](https://github.com/Rydion/Snapp/wiki/Building-Snapp) Snapp the next step is to deploy it.
 
-
 > TL;DR
-> * Copy the entire **build** folder to some location
+> * Copy the entire **build** directory wherever you want to have Snapp running
 > * Put a copy of the project's **package.json** next to it
-> * Zip the file and the folder
-> * Decompress the zip wherever you want to have Snapp running
 > * Make sure that both node and npm are installed
 > * Install production packages: **npm install --only=production**
-> * Run the app: **node build/snapp/Snapp.js** *
+> * Run the app*: **node build/snapp/Snapp.js**
 > * The application is now listening on port **80** and accessible through a browser  
 >  
 >  \* It's probably better to use a more robust method like [forever](https://www.npmjs.com/package/forever), a [windows service](https://nssm.cc/), etc.
 
 ## 1. Gather all relevant files
 
-After building the application you could run it right in that directory, but it is recommended to move the built application to some other directory (or machine).  
+After building the application you could run it right in that directory, but it is recommended to move the built application to a different directory (or machine).  
 
 You will need to copy the following files and folders from your project root directory:
 
 > build/  
 > package.json
 
-Note that you can change the name of the **build** folder to whatever you like, just don't mess with the contents. Ideally it should be called something like **snapp**.
+## 2. Putting files in place
 
-## 2. Installing dependencies
+Put the **build** directory and the package.json into whatever directory you want the application to be running in. It should look like this:
 
-Now that you have the **build** directory and the package.json just copy both to whatever directory you want your application to be running. For example on windows we could have something like:
-
-> C:\snapp\\  
-> ├── build\\  
+> ./  
+> ├── build/  
 > └── package.json
+
+## 3. Installing node & npm
+
+If you are deploying on the same machine where you built Snapp yo can skip to the [next step]().
+
+If not you need to install them on the new machine also. A bit more information about the process is found [here](https://github.com/Rydion/Snapp/wiki/Building-Snapp#2-installing-nodejs--npm).
+
+## 4. Installing production dependencies
+
+Even when built the project still depends on some external packages to work properly. We will need to install them by using the following npm command (that's also the reason why we needed to copy the package.json file):
+
+> npm install --only=production
+
+After the process is finished we should have the following directory structure:
+
+> ./  
+> ├── build/  
+> ├── node_modules/  
+> └── package.json
+
+
 
