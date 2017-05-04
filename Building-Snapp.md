@@ -1,4 +1,4 @@
-This page will go over some concepts of how the project is structured and what is needed in order to build it. This guide will only cover the basics and explain how to build it out-of-the-box.  
+This page will go over how the project is structured and what is needed in order to build it. This guide will only cover the basics and explain how to build it out-of-the-box.  
   
 > TL;DR
 > * Install **node** & **npm**
