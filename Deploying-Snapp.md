@@ -37,7 +37,7 @@ If not, you will need to install them on the new machine also. A bit more inform
 
 ## 4. Installing production dependencies
 
-The project depends on some external packages to work properly. We will need to install them by using the following npm command (that's also the reason why we needed to copy the package.json file):
+The project depends on some external packages to work properly. We will need to install them by using the following npm command (that's also the reason why we needed to copy the **package.json** file):
 
 > npm install --only=production
 
