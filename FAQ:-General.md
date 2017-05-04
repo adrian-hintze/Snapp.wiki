@@ -21,7 +21,7 @@ If you are using Safari change to a different browser. If you are using a differ
 
 ## The Snapp version you provide takes forever...
 
-Nothing I can do about it. It's no high-performance server, also it is located in Spain, which is quite far away from where a lot of users are located. The only solution I can offer is for you to self-host the application.
+Nothing I can do about it. It's no high-performance server, also it is located in Spain, which is quite far away from where a lot of Snapp users are located. The only solution I can offer is for you to self-host the application.
 
 ## With widescreen resolutions half the screen is just a black background
 
