@@ -29,4 +29,4 @@ This is Snap's default behaviour. I am looking into it and, depending on how muc
 
 ## Will Snapp ever be available in languages other than English?
 
-Currently there are no plans on localising the application.
+Currently there are no plans to localise the application.
