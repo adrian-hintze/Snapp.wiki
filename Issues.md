@@ -13,4 +13,4 @@ If you are going to open a new *bug* issue please do the following:
 * Make clear which operating system you are using, and its version
 * If the problem happens in the browser make clear which one you are using, and its version
 * Make clear which options you are using when submitting a Snap project
-* If you have problems with a particular Snap project please attach its source code (the xml file you are submitting to Snapp)
+* If you have problems with a particular Snap project please attach its source code (the .xml file you are submitting to Snapp)
