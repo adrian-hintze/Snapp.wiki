@@ -17,6 +17,7 @@ One you have [built](https://github.com/Rydion/Snapp/wiki/Building-Snapp) Snapp 
 3. [Installing Node.js & npm](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp#3-installing-nodejs--npm)
 4. [Installing production dependencies](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp#4-installing-production-dependencies)
 5. [Configuring Snapp](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp#5-configuring-snapp)
+6. [Launching Snapp](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp#6-launching-snapp)
 
 ## 1. Gather all relevant files
 
@@ -74,6 +75,25 @@ Defines (in bytes) the maximum size allowed for uploaded projects. If a user tri
 > Default value: true  
 > Valid values: true | false
 
-If set to true static resources (.js, .css, ...) will be compressed before being sent to the client. This should only be disabled if you plan on setting up a proxy server that will manage compression.
+If set to true, static resources (.js, .css, ...) will be compressed before being sent to the client. This should only be disabled if you plan on setting up a proxy server that will manage compression.
 
+## 6. Launching Snapp
 
+To start the application you just need to execute node and pass it the application's entry-point file as an argument. Like this:
+
+> node build/snapp/Snapp.js
+
+You'll see the following output:
+
+> \<INFO\> [\<timestamp\>] - Snapp.js::Snapp listening on port \<port\>.
+
+You can now access the given port through any browser and access the application. Also, a new **log** directory will be created in the build folder. The application logs will be created inside. They rotate daily.
+
+Even though launching the application like this works and may be enough for your use case if you want the application to be up 24/7, and recover from crashes, you will need to set up a more resilient system.
+
+It is recommended to just use the [forever](https://www.npmjs.com/package/forever) module, as it works across all systems and is very easy to set up.
+
+> npm -g install forever  
+> forever start build/snapp/Snapp.js
+
+If you are on Windows you could also look into setting up a Windows service by using [nssm](https://nssm.cc/).
