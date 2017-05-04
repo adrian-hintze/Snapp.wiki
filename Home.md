@@ -1,4 +1,4 @@
-![Snapp](https://raw.githubusercontent.com/Rydion/Snapp/master/github/snapp_logo.png)
+![Snapp](https://raw.githubusercontent.com/Rydion/Snapp/master/github/snapp_logo_700x138.png)
 
 1. [What is Snapp?](https://github.com/Rydion/Snapp/wiki#what-is-snapp)
 2. [Why Snapp?](https://github.com/Rydion/Snapp/wiki#why-snapp)
