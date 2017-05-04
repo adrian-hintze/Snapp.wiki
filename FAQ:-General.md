@@ -2,7 +2,7 @@ This page includes general frequently asked questions about Snapp.
 
 * [My sounds aren't playing! They work well with Snap!](https://github.com/Rydion/Snapp/wiki/FAQ:-General#my-sounds-arent-playing-they-work-well-with-snap)
 * [My program  stops executing at the same point every time!](https://github.com/Rydion/Snapp/wiki/FAQ:-General#my-program--stops-executing-at-the-same-point-every-time)
-* [I submit my project and wait... But my browser never downloads anything!](https://github.com/Rydion/Snapp/wiki/FAQ%3A-General#i-submit-my-project-and-wait-but-my-browser-never-downloads-anything)
+* [I submit my project and wait... But my browser never downloads anything!](https://github.com/Rydion/Snapp/wiki/FAQ:-General#i-submit-my-project-and-wait-but-my-browser-never-downloads-anything)
 * [The Snapp version you provide takes forever...](https://github.com/Rydion/Snapp/wiki/FAQ:-General#the-snapp-version-you-provide-takes-forever)
 * [With widescreen resolutions, half the screen is just a black background](https://github.com/Rydion/Snapp/wiki/FAQ:-General#with-widescreen-resolutions-half-the-screen-is-just-a-black-background)
 * [Will Snapp ever be available in languages other than English?](https://github.com/Rydion/Snapp/wiki/FAQ:-General#will-snapp-ever-be-available-in-languages-other-than-english)
