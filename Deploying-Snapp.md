@@ -5,7 +5,7 @@ One you have [built](https://github.com/Rydion/Snapp/wiki/Building-Snapp) Snapp 
 > TL;DR
 > * Copy the entire **build** directory wherever you want to have Snapp running
 > * Put a copy of the project's **package.json** next to it
-> * Make sure that both node and npm are installed
+> * Make sure that both **node** & **npm** are installed
 > * Install production packages: **npm install --only=production**
 > * Run the app*: **node build/snapp/Snapp.js**
 > * The application is now listening on port **80** and accessible through a browser  
