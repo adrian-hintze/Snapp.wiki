@@ -23,7 +23,7 @@ You will need to copy the following files and folders from your project root dir
 
 ## 2. Putting files in place
 
-Put the **build** directory and the package.json into whatever directory you want the application to be running in. It should look like this:
+Put the **build** directory and the **package.json** into whatever directory you want the application to be running in. It should look like this:
 
 > ./  
 > ├── build/  
