@@ -4,7 +4,7 @@ This page includes general frequently asked questions about Snapp.
 * [My program  stops executing at the same point every time!](https://github.com/Rydion/Snapp/wiki/FAQ:-General#my-program--stops-executing-at-the-same-point-every-time)
 * [I submit my project, wait but my browser never downloads anything!](https://github.com/Rydion/Snapp/wiki/FAQ:-General#i-submit-my-project-wait-but-my-browser-never-downloads-anything)
 * [The Snapp version you provide takes forever...](https://github.com/Rydion/Snapp/wiki/FAQ:-General#the-snapp-version-you-provide-takes-forever)
-* [With widescreen resolutions half the screen is just a black background](https://github.com/Rydion/Snapp/wiki/FAQ:-General#with-widescreen-resolutions-half-the-screen-is-just-a-black-background)
+* [With widescreen resolutions, half the screen is just a black background](https://github.com/Rydion/Snapp/wiki/FAQ:-General#with-widescreen-resolutions-half-the-screen-is-just-a-black-background)
 * [Will Snapp ever be available in languages other than English?](https://github.com/Rydion/Snapp/wiki/FAQ:-General#will-snapp-ever-be-available-in-languages-other-than-english)
 
 ## My sounds aren't playing! They work well with Snap!
@@ -23,7 +23,7 @@ If you are using Safari change to a different browser. If you are using a differ
 
 Nothing I can do about it. It's no high-performance server, also it is located in Spain, which is quite far away from where a lot of Snapp users are located. The only solution I can offer is for you to self-host the application.
 
-## With widescreen resolutions half the screen is just a black background
+## With widescreen resolutions, half the screen is just a black background
 
 This is Snap's default behaviour. I am looking into it and, depending on how much work it is to fix, something will be done, but I cannot promise anything at the moment.
 
