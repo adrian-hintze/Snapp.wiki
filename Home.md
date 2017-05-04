@@ -7,7 +7,7 @@
 
 ## What is Snapp?
 
-Snapp is a tool that generates standalone executables from [Snap](https://github.com/jmoenig/Snap--Build-Your-Own-Blocks) projects.
+Snapp is a tool that generates standalone executables from [Snap](https://snap.berkeley.edu/) projects.
 
 ## Why Snapp?
 
