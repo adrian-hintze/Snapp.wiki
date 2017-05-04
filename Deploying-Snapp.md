@@ -53,5 +53,26 @@ After the process is finished we should have the following directory structure:
 > ├── node_modules/  
 > └── package.json
 
+## 5. Configuring Snapp
+
+If you look inside the **build** directory you'll see a file called **snapp_conf.json**. This file has to exist and has to contain a correctly formatted [JSON](http://json.org/). This object may contain certain properties that will modify the application behaviour if found, if they are missing the application will use default values. The values can be changed at runtime but will not be applied until the application gets restarted. The following are all of the valid properties and their effects:
+
+> "port": <number>
+> Default value: 80
+> Valid values: 0 <= port < 65536
+
+Defines the port on which Snapp will listen for connections.
+
+> "uploadFileSizeLimit": <number>
+> Default value: 10000000
+> Valid values: 0 < uploadFileSizeLimit
+
+Defines (in bytes) the maximum size allowed for uploaded projects. If a user tries to upload a larger one they will get notified about the maximum size allowed (in MB). Note that the default limit is kinda low and should be able to be set quite higher on most machines and networks.
+
+> "compressStaticFiles": <boolean>
+> Default value: true
+> Valid values: true | false
+
+If set to true static resources (.js, .css, ...) will be compressed before being sent to the client. This should only be disabled if you plan on setting up a proxy server that will manage compression.
 
 
