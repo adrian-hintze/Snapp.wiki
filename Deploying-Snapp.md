@@ -12,6 +12,11 @@ One you have [built](https://github.com/Rydion/Snapp/wiki/Building-Snapp) Snapp 
 >  
 >  \* It's probably better to use a more robust method like [forever](https://www.npmjs.com/package/forever), a [windows service](https://nssm.cc/), etc.
 
+1. [Gather all relevant files](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp#1-gather-all-relevant-files)
+2. [Putting files in place](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp#2-putting-files-in-place)
+3. [Installing Node.js & npm](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp#3-installing-nodejs--npm)
+4. [Installing production dependencies](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp#4-installing-production-dependencies)
+
 ## 1. Gather all relevant files
 
 After building the application you could run it right in that directory, but it is recommended to move the built application to a different directory (or machine).  
@@ -29,7 +34,7 @@ Put the **build** directory and the **package.json** into whatever directory you
 > ├── build/  
 > └── package.json
 
-## 3. Installing node & npm
+## 3. Installing Node.js & npm
 
 If you are deploying on the same machine where you built Snapp yo can skip to the [next step]().
 
