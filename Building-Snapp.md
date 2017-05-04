@@ -16,7 +16,7 @@ This page will go over how the project is structured and what is needed in order
 
 ## 1. Obtaining the code
 
-If you want to build the project, the first step is to get the code on your computer. Preferably use **git** to clone the repository. Alternatively just download the entire project as a zip file.  
+If you want to build the project, the first step is to get the code on your computer. Preferably use **git** to clone the repository. Alternatively just download the entire project as a .zip file from GitHub.  
 
 ## 2. Installing Node.js & npm
 
