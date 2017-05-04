@@ -43,7 +43,7 @@ This section is only necessary if you want to learn a little bit more about the 
   
 All of the code is written in [Typescript](https://www.typescriptlang.org/), therefore it needs to be transpiled to JavaScript. This is done by the TypeScript compiler (**tsc**), which we have downloaded in the last step by using npm. The compiler needs to be configured correctly, this is usually done by including a **tsconfig.json** file in the project. As this project contains both client and server code, and they have different needs, there are two files in the project root directory, **client-tsconfig.json** and **server-tsconfig.json**.
   
-The server code does not need any more than the TypeScript compiler. The client code though needs a little extra help. We use [webpack](https://webpack.github.io/) to take care of all the complex building process. Webpack has also been downloaded by npm and also needs a configuration file to work properly, **webpack.config.js**. As webpack's configuration is somewhat more complex, its configuration is defined across several files in the **conf/** folder and the main file only imports it.
+The server code does not need any more than the TypeScript compiler. The client code though needs a little extra help. We use [webpack](https://webpack.github.io/) to take care of the complex building process. Webpack has also been downloaded by npm and also needs a configuration file to work properly, **webpack.config.js**. As webpack's configuration is somewhat more complex, its configuration is defined across several files in the **conf/** folder and the main file only imports it.
 
 ## 5. Building
 
