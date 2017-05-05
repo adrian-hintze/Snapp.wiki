@@ -21,6 +21,8 @@ One you have [built](https://github.com/Rydion/Snapp/wiki/Building-Snapp) Snapp 
 
 ## 1. Gather all relevant files
 
+If you have downloaded the built application instead of building it yourself just go to the [next step](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp#2-putting-files-in-place).
+
 After building the application you could run it right in that directory, but it is recommended to move the built application to a different directory (or machine).  
 
 You will need to copy the following files and folders from your project root directory:
