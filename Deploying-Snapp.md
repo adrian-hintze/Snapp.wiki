@@ -1,6 +1,4 @@
-# WIP
-
-One you have [built](https://github.com/Rydion/Snapp/wiki/Building-Snapp) Snapp the next step is to deploy it.
+Once you have [built](https://github.com/Rydion/Snapp/wiki/Building-Snapp) Snapp the next step is to deploy it.
 
 > TL;DR
 > * Copy the entire **build** directory wherever you want to have Snapp running
