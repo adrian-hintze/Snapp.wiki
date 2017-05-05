@@ -1,4 +1,6 @@
-This page will go over how the project is structured and what is needed in order to build it. This guide will only cover the basics and explain how to build it out-of-the-box.  
+This page will go over how the project is structured and what is needed in order to build it. This guide will only cover the basics and explain how to build it out-of-the-box.
+
+**IMPORTANT! If you only want to build Snapp in order to deploy it, just go over to [this release](https://github.com/Rydion/Snapp/releases/tag/v2.0.0) and download *Snapp-v2.0.0.zip*. This file contains the already built application. Once you have it go over to the [deployment guide](https://github.com/Rydion/Snapp/wiki/Deploying-Snapp).**
   
 > TL;DR
 > * Install **node** & **npm**
