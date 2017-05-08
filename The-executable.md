@@ -4,6 +4,8 @@ A quick look at the generated executable by OS. Structure, features and quirks.
 
 The following is true for **all** versions of the executable.
 
+* As soon as you execute the executable it will start loading your project. This may take some time. You may only see a white screen or some jumbled up sprites until the project finishes loading.
+
 * Once the project has been loaded, Snap's **flag** event will be fired **once**. This means that if your project starts when the green flag is pressed, it will start immediately. This also means that it will only run once.   
 Depending on your project, you might want to change the start of the execution to a **"when \<key\> pressed"** block.
 
