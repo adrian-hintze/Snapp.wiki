@@ -35,7 +35,7 @@ You want to ignore everything and execute the \<project_name\>.exe file. Dependi
 
 As the entire application is stored inside the .app folder, as a MacOS user you won't see any clutter. Except if you manually start digging through the .app.
 
-Just execute the application. It is likely that MacOS will complain, depending on your security settings. This is normal as the application is not signed in any way.
+Just execute the application. It is likely that MacOS will complain about running an unknown application. This is normal as the application is not signed in any way.
 
 ### Features
 
@@ -45,9 +45,9 @@ You should be able to use standard MacOS shortcuts to close, minimise and maximi
 
 ### Structure
 
-> ./
-> ├── \<project_name\>.snapp/
-> └── \<project_name\>.desktop
+> ./   
+> ├── \<project_name\>.snapp/   
+> └── \<project_name\>.desktop   
 
 If you are using a GNOME-based desktop you should be able to execute the application by opening the **.desktop** file. As a bonus the file will auto-update it's icon to something snappier!
 
