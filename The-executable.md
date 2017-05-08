@@ -49,6 +49,6 @@ You should be able to use standard MacOS shortcuts to close, minimise and maximi
 > ├── \<project_name\>.snapp/   
 > └── \<project_name\>.desktop   
 
-If you are using a GNOME-based desktop you should be able to execute the application by opening the **.desktop** file. As a bonus the file will auto-update it's icon to something snappier!
+If you are using a GNOME-based desktop you should be able to execute the application by opening the **.desktop** file. As a bonus, the file will auto-update it's icon to something snappier!
 
 If for some reason the **.desktop** file doesn't work for you just open the **.snapp** folder and execute the corresponding binary file directly.
