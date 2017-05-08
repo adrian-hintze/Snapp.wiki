@@ -41,6 +41,10 @@ Just execute the application. It is likely that MacOS will complain about runnin
 
 You should be able to use standard MacOS shortcuts to close, minimise and maximise the application.
 
+### Quirks
+
+If you have a retina display the executable may look fuzzier than Snap running on a browser.
+
 ## Linux
 
 ### Structure
