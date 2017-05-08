@@ -4,7 +4,7 @@ A quick look at the generated executable by OS. Structure, features and quirks.
 
 The following is true for **all** versions of the executable.
 
-* Once the project has been loaded Snap's **flag** event will be fired **once**. This means that if your project starts when the green flag is pressed, it will start immediately. This also means that it will only run once.   
+* Once the project has been loaded, Snap's **flag** event will be fired **once**. This means that if your project starts when the green flag is pressed, it will start immediately. This also means that it will only run once.   
 Depending on your project, you might want to change the start of the execution to a **"when \<key\> pressed"** block.
 
 * MP3 sounds and other proprietary formats won't work. Check out [this Q&A](https://github.com/Rydion/Snapp/wiki/FAQ:-General#my-sounds-arent-playing-they-work-well-with-snap) for more details.
