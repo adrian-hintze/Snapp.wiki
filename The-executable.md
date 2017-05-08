@@ -30,7 +30,8 @@ You want to ignore everything and execute the \<project_name\>.exe file. Dependi
 
 ### Structure
 
-> \<project_name\>.app
+> ./
+> └── \<project_name\>.app
 
 As the entire application is stored inside the .app folder, as a MacOS user you won't see any clutter. Except if you manually start digging through the .app.
 
