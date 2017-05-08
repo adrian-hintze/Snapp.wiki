@@ -17,7 +17,7 @@ Depending on your project, you might want to change the start of the execution t
 
 > .\<project_name\>/  
 > ├── bunch_of_files  
-> ├── bunch_of_folders/  
+> ├── bunch_of_directories/  
 > └── \<project_name\>.exe
 
 You want to ignore everything and execute the \<project_name\>.exe file. Depending on your [UAC](https://en.wikipedia.org/wiki/User_Account_Control) settings, Windows might complain about executing an unknown program. This is normal as the executables are not signed in any way.
@@ -33,7 +33,7 @@ You want to ignore everything and execute the \<project_name\>.exe file. Dependi
 > ./   
 > └── \<project_name\>.app
 
-As the entire application is stored inside the .app folder, as a MacOS user you won't see any clutter. Except if you manually start digging through the .app.
+As the entire application is stored inside the .app directory, as a MacOS user you won't see any clutter. Except if you manually start digging through the .app.
 
 Just execute the application. It is likely that MacOS will complain about running an unknown application. This is normal as the application is not signed in any way.
 
@@ -55,4 +55,4 @@ If you have a retina display the executable may look fuzzier than Snap running o
 
 If you are using a GNOME-based desktop you should be able to execute the application by opening the **.desktop** file. As a bonus, the file will auto-update it's icon to something snappier!
 
-If for some reason the **.desktop** file doesn't work for you just open the **.snapp** folder and execute the corresponding binary file directly.
+If for some reason the **.desktop** file doesn't work for you just open the **.snapp** directory and execute the corresponding binary file directly.
