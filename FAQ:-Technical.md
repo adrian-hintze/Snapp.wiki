@@ -1,7 +1,7 @@
 This page includes frequently asked questions about the technical aspects of Snapp.
 
 [Does Snapp support HTTPS?](https://github.com/Rydion/Snapp/wiki/FAQ:-Technical#does-snapp-support-https)
-[Will there be Raspberry Pi (ARMv6/7) support?](https://github.com/Rydion/Snapp/wiki/FAQ:-Technical#does-snapp-support-https)
+[Will there be Raspberry Pi (ARMv6/7) support?](https://github.com/Rydion/Snapp/wiki/FAQ:-Technical#will-there-be-raspberry-pi-armv67-support)
 
 ## Does Snapp support HTTPS?
 
