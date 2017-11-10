@@ -11,4 +11,4 @@ Currently not. If you want to use HTTPS to connect to your self-hosted version o
 
 TL;DR: not in the near future.
 
-Snapp uses [NW.js](https://nwjs.io/) to build the executable. Currently they do not offer an official build for Raspberry Pi. A few unofficial builds do exist but I feel hesitant about using them because I can't be sure that they are going to be maintained. Also, currently I'm not able to build and maintain one myself. That being said, if the situation changes and a build becomes available in one way or another, this functionality will be added as it is one of the more demanded new features.
+Snapp uses [NW.js](https://nwjs.io/) to build the executable. Currently they do not offer an official build for Raspberry Pi. A few unofficial builds do exist, but I feel hesitant about using them because I can't be sure that they are going to be maintained. Also, currently I'm not able to build and maintain one myself. That being said, if the situation changes and a build becomes available in one way or another, this functionality will be added as it is one of the more demanded new features.
